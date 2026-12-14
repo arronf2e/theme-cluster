@@ -1,0 +1,18 @@
+{
+  "note": "Constructed consultation comments for the studionet demo. Not a real consultation.",
+  "round_id": "park-feedback",
+  "topic": "How should the neighbourhood park be improved?",
+  "max_themes": 8,
+  "agreement_bps": 7500,
+  "one_per_author": false,
+  "comments": [
+    "The park needs more benches near the playground for parents.",
+    "Please add benches by the playground, parents have nowhere to sit.",
+    "More seating near the playground would help families.",
+    "The street lights on the east path are broken and it is dark at night.",
+    "Lighting on the east path is broken, it feels unsafe after dark.",
+    "The public toilets are closed most weekends.",
+    "Toilets in the park are locked on weekends, very inconvenient.",
+    "Could we have a water fountain near the running track?"
+  ]
+}

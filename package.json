@@ -1,0 +1,9 @@
+{
+  "name": "theme-cluster-deploy",
+  "private": true,
+  "type": "module",
+  "description": "Dry-run deploy helper for the ThemeCluster intelligent contract.",
+  "dependencies": {
+    "genlayer-js": "2.2.0"
+  }
+}
